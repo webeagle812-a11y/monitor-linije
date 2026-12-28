@@ -4,4 +4,4 @@ Spletno orodje, ki iz videa proizvodnega procesa izmeri čas cikla, poišče zas
 
 **Dostop imajo samo povabljeni z geslom.** Stran je zašifrirana (AES-256-GCM, ključ iz gesla prek PBKDF2-SHA256); brez gesla ni mogoče prebrati ne vsebine ne kode. Če ste geslo prejeli, odprite https://webeagle812-a11y.github.io/monitor-linije/ in ga vpišite.
 
-Mapa `test/` vsebuje samo simuliran posnetek stroja za preizkus.
+Mapa `test/` vsebuje samo simulirana posnetka (stroj, steklarna) za preizkus.
